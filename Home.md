@@ -8,7 +8,7 @@ Welcome to the lets-role-system-witcher wiki!
   * Tab
     * Profil
     * Carac & Compt
-    * Inventory
+    * Inventaire
     * Magie
     * Combat
     * Notes
@@ -25,7 +25,7 @@ Welcome to the lets-role-system-witcher wiki!
   * Tab
     * Profile
     * Statistics & Skills
-    * Inventaire
+    * Inventory
     * Magic
     * Combat
     * Notes
