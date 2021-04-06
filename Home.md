@@ -1,7 +1,7 @@
 Welcome to the lets-role-system-witcher wiki!
 
 # :fr: Sommaire:
-* Feuille de PJ
+* [Feuille de PJ](https://github.com/MacNaab/lets-role-system-witcher/wiki/Feuille-PJ)
   * Page principale
     * Menu vertical
     * Menu horizontal
@@ -13,9 +13,9 @@ Welcome to the lets-role-system-witcher wiki!
     * Combat
     * Notes
     * Guide
-* Feuille de Monstre
-* Feuille de PnJ
-* Feuille de MJ
+* [Feuille de Monstre](https://github.com/MacNaab/lets-role-system-witcher/wiki/Feuille-Monstre)
+* [Feuille de PnJ](https://github.com/MacNaab/lets-role-system-witcher/wiki/Feuille-PnJ)
+* [Feuille de MJ](https://github.com/MacNaab/lets-role-system-witcher/wiki/Feuille-MJ)
 ***
 # :gb: Summary
 * PC's sheet
