@@ -120,12 +120,14 @@ Une autre, inférieure, listant les armes, armures, objets, composants et schém
   * Durée
   * Composants
 ### Magie
+![](https://raw.githubusercontent.com/MacNaab/lets-role-system-witcher/main/image/magie.png)
 Divisé en deux parties, une supérieure affichant la vigueur, le focus ainsi qu'une petite zone de texte pour d'éventuelles notes.
 
 Une autre, inférieure, listant les sorts, invocations, signes, rituels et envoûtements.
 
 *La magie n'est pas encore automatisée.*
 ### Combat
+![](https://raw.githubusercontent.com/MacNaab/lets-role-system-witcher/main/image/Combat.png)
 * Initiative
 * Attaque
   * Corps à corps
