@@ -21,30 +21,30 @@ Il s'agit de la partie "fixe" de la feuille de PJ qui est composé d'un ["Menu v
 ### Menu vertical
 La partie verticale (à la gauche de la fiche) est en deux parties:
 * Supérieure:
-  * Nom du PJ, celui-ci sera repris dans le menu Character
+  * Nom du PJ, celui-ci sera repris dans le menu *Character*.
   * Surnom
-  * Avatar et Token, le token sera utilisé lors du drag n drop sur la carte
-  * Race du PJ, sera repris dans le menu Character
-  * Profession du PJ, sera repris dans le menu Character
-  * Origine du PJ, le bonus sera ajouté automatiquement à la fiche
+  * Avatar et Token, le token sera utilisé lors du drag n drop sur la carte.
+  * Race du PJ, sera repris dans le menu *Character*.
+  * Profession du PJ, sera repris dans le menu *Character*.
+  * Origine du PJ, le bonus sera ajouté automatiquement à la fiche.
   * Age du PJ
 * Inférieure: JET RAPIDE
-  * Initiative: jet d'initiative
-  * Sauvegarde: jet d'Étourdissement
+  * Initiative: jet d'initiative.
+  * Sauvegarde: jet d'Étourdissement.
   * Combat: la liste des compétences de combat, cliquez sur les dé pour lancer le jet.
   * Magie: la liste des compétences magiques, cliquez sur les dé pour lancer le jet.
   * Indice: la liste des dégâts d'indice, cliquez sur les dé pour lancer le jet.
 ### Menu horizontal
 La partie horizontale (supérieur droit de la fiche) est également en deux parties:
-* Gauche: différentes jauges interactives
+* Gauche, différentes jauges interactives:
   * Santé: représente vos points de santé actuels et maximum.
   * Endurance: représente vos points d'endurance actuels et maximum.
   * Concentration: représente vos points de concentration actuels et maximum.
 * Droite:
-  * Couronnes: pour y stocker vos couronnes en votre possession.
-  * Couronnes (banque): pour y stocker vos couronnes en banque.
-  * Points de Progression: pour y stocker vos P.P. non dépensés.
-  * Chance (actuelle): pour y stocker vos points de chance non dépensés.
+  * Couronnes: pour y noter vos couronnes en votre possession.
+  * Couronnes (banque): pour y noter vos couronnes en banque.
+  * Points de Progression: pour y noter vos P.P. non dépensés.
+  * Chance (actuelle): pour y noter vos points de chance non dépensés.
   * Statut social: vous pouvez y noter des informations à propos du statut de votre PJ.
 ## Tab
 Le "Tab" correspond au menu ouvrant les vues suivantes:
@@ -58,13 +58,13 @@ En plusieurs parties:
 représente les caractéristiques primaires et secondaires de votre PJ sous la forme du "tableau" suivant:
   * Caractéristiques: nom de la caractéristique, **permet de lancer un jet en cliquant dessus**.
   * Base: correspond à la valeur de Base que possède votre PJ dans cette caractéristique. C'est cette valeur que vous devez augmenter avec vos P.P.
-  * Mod: correspond aux modificateurs actifs de cette compétence. Cette case se calcul automatique via la catégorie "Modificateurs actifs"
+  * Mod: correspond aux modificateurs actifs de cette compétence. Cette case se calcul automatique via la catégorie "*Modificateurs actifs*".
   * Final: somme de Base et Mod.
 * Compétences: 
 représente les différentes compétences du jeu sous la forme du "tableau" suivant:
   * Compétences: nom de la compétence, **permet de lancer un jet en cliquant dessus**.
   * Base: correspond à la valeur de Base que possède votre PJ dans cette caractéristique. C'est cette valeur que vous devez augmenter avec vos P.P.
-  * Mod: correspond aux modificateurs actifs de cette compétence. Cette case se calcul automatique via la catégorie "Modificateurs actifs"
+  * Mod: correspond aux modificateurs actifs de cette compétence. Cette case se calcul automatique via la catégorie "*Modificateurs actifs*"
   * Final: somme de Base et Mod.
 
 ![](https://community.lets-role.com/uploads/default/original/2X/8/8f82d142073f2fb03f347196bfcb1b1cc9692a0d.png)
@@ -147,7 +147,7 @@ Une autre, inférieure, listant les sorts, invocations, signes, rituels et envo�
     * Icône: permet de lancer le jet. 
 * Calcul: permet de simuler l'attaque.
   * Jet d'attaque
-  * Localisation
+  * Localisation: si l’attaque vise une zone précise ou non.
   * Jet de défense
   * Icône: permet de générer l'attaque. Le résultat de celle-ci sera affiché en dessous.
 * Dommages
@@ -163,7 +163,7 @@ Une autre, inférieure, listant les sorts, invocations, signes, rituels et envo�
   * R/V: renseignez ici la résistance ou vulnérabilité de la cible.
   * PA: valeur Pouvoir d'Arret de la cible.
   * Icône: permet de lancer le jet.
-* Dommages - complet
+* Dommages - complet: calculer des dégâts touchant toutes les localisations de la cible.
   * Dégâts
   * Critique
   * R/V
