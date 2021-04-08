@@ -10,6 +10,7 @@
   * [Inventaire](#inventaire)
   * [Magie](#magie)
   * [Combat](#combat)
+  * [Règles optionnelles](#regles-optionnelles)
   * [Notes](#notes)
   * [Guide](#guide)
 
@@ -169,6 +170,11 @@ Une autre, inférieure, listant les sorts, invocations, signes, rituels et envo�
   * R/V
   * PA: renseignez les PA de chaque localisation.
   * Icône: permet de lancer le jet. Chaque localisation sera lancé individuellement,  la somme totale sera affiché en dessous.
+### Règles optionnelles
+Vous y trouverez les différentes règles optionnelles officielles:
+* Adrénaline
+* Combat verbal
+* Système d'investigation
 ### Notes
 Vous pouvez y écrire vos notes.
 ### Guide
