@@ -9,8 +9,9 @@ Tableau récapitulatif des races:
 | Nain | Base |
 | Sorceleur |  Base |
 | Halfelin | Seigneurs et fiefs |
-| Gnome | Fan |
-| Vampire | Fan |
+| Gnome | [Fan](https://www.the-witcher-jdr.fr/fichiers/aides/creations_personnages/gnome_dryades_naiades.pdf) |
+| Ein Ichaer | [Fan](https://www.the-witcher-jdr.fr/fichiers/aides/creations_personnages/source.pdf) |
+| Vampire | [Fan](https://www.the-witcher-jdr.fr/fichiers/aides/creations_personnages/vampire.pdf) |
 
 ## Profession
 Tableau récapitulatif des professions:
@@ -26,10 +27,10 @@ Tableau récapitulatif des professions:
 | Prêtre | Base |
 | Sorceleur | Base |
 | Noble | Base |
-| Fanatique | Fan|
-| Hors-la-loi | Fan |
-| Nomade | Fan |
-| Vampire | Fan |
+| Fanatique | [Fan](https://www.the-witcher-jdr.fr/fichiers/aides/creations_personnages/fanatique.pdf) |
+| Hors-la-loi | [Fan](https://www.the-witcher-jdr.fr/fichiers/aides/creations_personnages/fanatique.pdf) |
+| Nomade | [Fan](https://www.the-witcher-jdr.fr/fichiers/aides/creations_personnages/fanatique.pdf) |
+| Vampire | [Fan](https://www.the-witcher-jdr.fr/fichiers/aides/creations_personnages/vampire.pdf) |
 
 ## Lancer de jet
 La plupart des jets de dés (caractéristiques et compétences) seront sous la forme:
