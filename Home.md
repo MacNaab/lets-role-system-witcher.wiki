@@ -1,7 +1,11 @@
 Welcome to the lets-role-system-witcher wiki!
 
 # :fr: Sommaire:
-* Global
+* [Pré-requis](https://github.com/MacNaab/lets-role-system-witcher/wiki/Pr%C3%A9requis)
+  * Races
+  * Professions
+  * Jet de dés
+  * Homebrew
 * [Feuille de PJ](https://github.com/MacNaab/lets-role-system-witcher/wiki/Feuille-PJ)
   * Page principale
     * Menu vertical
